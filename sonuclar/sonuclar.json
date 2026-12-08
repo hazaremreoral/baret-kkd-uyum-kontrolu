@@ -1,0 +1,409 @@
+{
+  "veri": {
+    "kirpilan_kafa": 20254,
+    "fotograf": 4879,
+    "dagilim": {
+      "egitim": {
+        "baretli": 11026,
+        "baretsiz": 3239,
+        "fotoğraf": 3415,
+        "baretsiz oranı": 0.227
+      },
+      "dogrulama": {
+        "baretli": 2313,
+        "baretsiz": 628,
+        "fotoğraf": 732,
+        "baretsiz oranı": 0.214
+      },
+      "test": {
+        "baretli": 2327,
+        "baretsiz": 721,
+        "fotoğraf": 732,
+        "baretsiz oranı": 0.237
+      }
+    }
+  },
+  "sinif_agirliklari": [
+    0.6468800902366638,
+    2.202068567276001
+  ],
+  "maliyet": {
+    "kacirma": 10,
+    "yanlis_alarm": 1
+  },
+  "secilen_esikler": {
+    "Küçük CNN (temel)": 0.19,
+    "ResNet18": 0.04,
+    "ResNet18 + ağırlıklı kayıp": 0.06,
+    "MobileNetV2 + ağırlıklı kayıp": 0.04,
+    "CLIP (eğitimsiz)": 0.57
+  },
+  "sonuc_tablosu": [
+    {
+      "model": "Herkese 'baretli' de",
+      "esik": "-",
+      "duyarlilik": 0.0,
+      "kesinlik": 0.0,
+      "f1": 0.0,
+      "dogruluk": 0.7634514436,
+      "kacirilan": 721,
+      "yanlis_alarm": 0
+    },
+    {
+      "model": "Küçük CNN (temel)",
+      "esik": 0.5,
+      "duyarlilik": 0.932038835,
+      "kesinlik": 0.8948069241,
+      "f1": 0.9130434783,
+      "dogruluk": 0.9580052493,
+      "kacirilan": 49,
+      "yanlis_alarm": 79
+    },
+    {
+      "model": "Küçük CNN (temel)",
+      "esik": 0.19,
+      "duyarlilik": 0.9694868239,
+      "kesinlik": 0.7925170068,
+      "f1": 0.8721147848,
+      "dogruluk": 0.9327427822,
+      "kacirilan": 22,
+      "yanlis_alarm": 183
+    },
+    {
+      "model": "ResNet18",
+      "esik": 0.5,
+      "duyarlilik": 0.9736477115,
+      "kesinlik": 0.9486486486,
+      "f1": 0.9609856263,
+      "dogruluk": 0.9812992126,
+      "kacirilan": 19,
+      "yanlis_alarm": 38
+    },
+    {
+      "model": "ResNet18",
+      "esik": 0.04,
+      "duyarlilik": 0.9944521498,
+      "kesinlik": 0.8973717146,
+      "f1": 0.9434210526,
+      "dogruluk": 0.9717847769,
+      "kacirilan": 4,
+      "yanlis_alarm": 82
+    },
+    {
+      "model": "ResNet18 + ağırlıklı kayıp",
+      "esik": 0.5,
+      "duyarlilik": 0.9708737864,
+      "kesinlik": 0.9628610729,
+      "f1": 0.9668508287,
+      "dogruluk": 0.9842519685,
+      "kacirilan": 21,
+      "yanlis_alarm": 27
+    },
+    {
+      "model": "ResNet18 + ağırlıklı kayıp",
+      "esik": 0.06,
+      "duyarlilik": 0.9916782247,
+      "kesinlik": 0.9039190898,
+      "f1": 0.9457671958,
+      "dogruluk": 0.9730971129,
+      "kacirilan": 6,
+      "yanlis_alarm": 76
+    },
+    {
+      "model": "MobileNetV2 + ağırlıklı kayıp",
+      "esik": 0.5,
+      "duyarlilik": 0.9625520111,
+      "kesinlik": 0.9638888889,
+      "f1": 0.9632199861,
+      "dogruluk": 0.9826115486,
+      "kacirilan": 27,
+      "yanlis_alarm": 26
+    },
+    {
+      "model": "MobileNetV2 + ağırlıklı kayıp",
+      "esik": 0.04,
+      "duyarlilik": 0.9889042996,
+      "kesinlik": 0.9036755387,
+      "f1": 0.9443708609,
+      "dogruluk": 0.9724409449,
+      "kacirilan": 8,
+      "yanlis_alarm": 76
+    },
+    {
+      "model": "CLIP (eğitimsiz)",
+      "esik": 0.5,
+      "duyarlilik": 0.9680998613,
+      "kesinlik": 0.5806988353,
+      "f1": 0.725949038,
+      "dogruluk": 0.8270997375,
+      "kacirilan": 23,
+      "yanlis_alarm": 504
+    },
+    {
+      "model": "CLIP (eğitimsiz)",
+      "esik": 0.57,
+      "duyarlilik": 0.9500693481,
+      "kesinlik": 0.6227272727,
+      "f1": 0.7523338825,
+      "dogruluk": 0.8520341207,
+      "kacirilan": 36,
+      "yanlis_alarm": 415
+    }
+  ],
+  "model_bilgisi": {
+    "Küçük CNN (temel)": {
+      "parametre": 102082,
+      "ms_goruntu": 0.504
+    },
+    "ResNet18": {
+      "parametre": 11177538,
+      "ms_goruntu": 0.479
+    },
+    "ResNet18 + ağırlıklı kayıp": {
+      "parametre": 11177538,
+      "ms_goruntu": 0.443
+    },
+    "MobileNetV2 + ağırlıklı kayıp": {
+      "parametre": 2226434,
+      "ms_goruntu": 0.457
+    },
+    "CLIP (eğitimsiz)": {
+      "parametre": 151277313,
+      "ms_goruntu": 4.685
+    }
+  },
+  "clip": {
+    "model": "openai/clip-vit-base-patch32",
+    "istemler": {
+      "A": [
+        "a photo of a person wearing a hard hat",
+        "a photo of a person without a hard hat"
+      ],
+      "B": [
+        "a photo of a head wearing a safety helmet",
+        "a photo of a bare head with no helmet"
+      ],
+      "C": [
+        "a construction worker wearing a helmet",
+        "a person's head with hair and no helmet"
+      ]
+    },
+    "secilen_istem": "B",
+    "dogrulama_sonuclari": {
+      "A": {
+        "duyarlilik": 0.4251592356687898,
+        "kesinlik": 0.9888888888888889,
+        "f1": 0.5946547884187082,
+        "dogruluk": 0.8762325739544373,
+        "kacirilan": 361,
+        "yanlis_alarm": 3
+      },
+      "B": {
+        "duyarlilik": 0.9633757961783439,
+        "kesinlik": 0.5435759209344115,
+        "f1": 0.6950028719126939,
+        "dogruluk": 0.819449166950017,
+        "kacirilan": 23,
+        "yanlis_alarm": 508
+      },
+      "C": {
+        "duyarlilik": 0.9920382165605095,
+        "kesinlik": 0.4252559726962457,
+        "f1": 0.5953177257525083,
+        "dogruluk": 0.7120027201632098,
+        "kacirilan": 5,
+        "yanlis_alarm": 842
+      }
+    }
+  },
+  "boyuta_gore_duyarlilik": {
+    "16–32 px": {
+      "baretsiz sayısı": 349,
+      "Küçük CNN (temel)": 0.9742120344,
+      "ResNet18": 0.9971346705,
+      "ResNet18 + ağırlıklı kayıp": 0.9914040115,
+      "MobileNetV2 + ağırlıklı kayıp": 0.9856733524,
+      "CLIP (eğitimsiz)": 0.9369627507
+    },
+    "33–49 px": {
+      "baretsiz sayısı": 255,
+      "Küçük CNN (temel)": 0.9647058824,
+      "ResNet18": 0.9960784314,
+      "ResNet18 + ağırlıklı kayıp": 0.9960784314,
+      "MobileNetV2 + ağırlıklı kayıp": 0.9960784314,
+      "CLIP (eğitimsiz)": 0.9490196078
+    },
+    "50–282 px": {
+      "baretsiz sayısı": 117,
+      "Küçük CNN (temel)": 0.9658119658,
+      "ResNet18": 0.9829059829,
+      "ResNet18 + ağırlıklı kayıp": 0.9829059829,
+      "MobileNetV2 + ağırlıklı kayıp": 0.9829059829,
+      "CLIP (eğitimsiz)": 0.9914529915
+    }
+  },
+  "hata_analizi_modeli": "ResNet18 + ağırlıklı kayıp",
+  "parlakliga_gore_hata": {
+    "karanlık": {
+      "baretsiz sayısı": 410.0,
+      "kaçırma oranı": 0.0024390244,
+      "baretli sayısı": 606.0,
+      "yanlış alarm oranı": 0.0594059406
+    },
+    "orta": {
+      "baretsiz sayısı": 196.0,
+      "kaçırma oranı": 0.0102040816,
+      "baretli sayısı": 820.0,
+      "yanlış alarm oranı": 0.0195121951
+    },
+    "aydınlık": {
+      "baretsiz sayısı": 115.0,
+      "kaçırma oranı": 0.0260869565,
+      "baretli sayısı": 901.0,
+      "yanlış alarm oranı": 0.0266370699
+    }
+  },
+  "gecmisler": {
+    "Küçük CNN (temel)": {
+      "egitim_kaybi": [
+        0.2758404805895909,
+        0.19332134639782275,
+        0.1668987390423005,
+        0.15089222292105356,
+        0.14488402849283294,
+        0.1305842401174508,
+        0.12690466911467677,
+        0.11608864109933147,
+        0.12347651272907702,
+        0.10935573832396663,
+        0.11296455050471621,
+        0.11007638967563678
+      ],
+      "dogrulama_kaybi": [
+        0.20240712676555758,
+        0.18593820444137538,
+        0.1676953162355757,
+        0.1398734637808127,
+        0.1204284527236124,
+        0.1461167288491289,
+        0.11884701782973678,
+        0.11907186219579546,
+        0.1225360619377336,
+        0.10418738138509502,
+        0.11454251233269186,
+        0.11137879547396715
+      ],
+      "dogrulama_f1": [
+        0.8224956063268892,
+        0.8451944240645635,
+        0.870748299319728,
+        0.88,
+        0.9013632718524459,
+        0.8536585365853658,
+        0.9069767441860466,
+        0.9046875,
+        0.9162098668754893,
+        0.9051937345424566,
+        0.910828025477707,
+        0.9118347895154885
+      ]
+    },
+    "ResNet18": {
+      "egitim_kaybi": [
+        0.10226597652711494,
+        0.03381188115920471,
+        0.016646817261780765,
+        0.012090025781342075,
+        0.012761252644807075,
+        0.008344671836355783,
+        0.0080262123702092,
+        0.005420808300971358
+      ],
+      "dogrulama_kaybi": [
+        0.04288510034295905,
+        0.03834721321396502,
+        0.03698458192462785,
+        0.04210023635181996,
+        0.047724153427232976,
+        0.03844250959022156,
+        0.03864644952713734,
+        0.04406656289903212
+      ],
+      "dogrulama_f1": [
+        0.9601301871440195,
+        0.9637223974763406,
+        0.9702333065164923,
+        0.9681528662420382,
+        0.9641693811074918,
+        0.9671210906174819,
+        0.9743178170144462,
+        0.9679487179487181
+      ]
+    },
+    "ResNet18 + ağırlıklı kayıp": {
+      "egitim_kaybi": [
+        0.12969908401418362,
+        0.03667897970539371,
+        0.021000443053648236,
+        0.017378512463348605,
+        0.01102619775416443,
+        0.011714758298562528,
+        0.013386682166087599,
+        0.007715220801608001
+      ],
+      "dogrulama_kaybi": [
+        0.05412981421799126,
+        0.042392142651560195,
+        0.04566280276789141,
+        0.05768405884473918,
+        0.0402605259592782,
+        0.03582669504237637,
+        0.06290017492468768,
+        0.04231017457105318
+      ],
+      "dogrulama_f1": [
+        0.9537979639780736,
+        0.9706115965051628,
+        0.9620253164556962,
+        0.9608763693270734,
+        0.9705179282868525,
+        0.9759229534510432,
+        0.9565891472868217,
+        0.9712918660287081
+      ]
+    },
+    "MobileNetV2 + ağırlıklı kayıp": {
+      "egitim_kaybi": [
+        0.13755551093802132,
+        0.04699630309745037,
+        0.03079758379889128,
+        0.022257125363552985,
+        0.014362524486386145,
+        0.011257720241552272,
+        0.013713994624531906,
+        0.008041614419925935
+      ],
+      "dogrulama_kaybi": [
+        0.06355230372927295,
+        0.05459164154444451,
+        0.0529058681625527,
+        0.056525849031372484,
+        0.04492492332867075,
+        0.06225477035902504,
+        0.0485029984233899,
+        0.047266502641407415
+      ],
+      "dogrulama_f1": [
+        0.9495733126454615,
+        0.9605678233438486,
+        0.9569303054032889,
+        0.960691823899371,
+        0.9718875502008031,
+        0.961628817541112,
+        0.9644268774703557,
+        0.9690230341540905
+      ]
+    }
+  },
+  "cihaz": "cuda"
+}
